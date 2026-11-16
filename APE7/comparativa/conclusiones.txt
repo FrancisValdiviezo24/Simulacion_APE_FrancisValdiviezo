@@ -1,0 +1,7 @@
+Resultados numericos coincidentes en los 4 escenarios.
+Mejor aproximacion de esta ejecucion: N=1000000, pi=3.14112, error=4.726535897932038E-4.
+Tiempos de una ejecucion; no representan un benchmark concluyente.
+N=1000: menor tiempo observado en Java.
+N=10000: menor tiempo observado en Java.
+N=100000: menor tiempo observado en Java.
+N=1000000: menor tiempo observado en Java.
